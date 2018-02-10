@@ -12,6 +12,8 @@ Provides a queryable interface for recordings stored on the NVR. Each recording 
 
 InProgress value for "always record" cameras hasn't been tested yet, but recordings can be filtered to just motion events, so even if its an issue, one could look for just these triggered recordings...
 
+Notice that this only returns if a recording actually takes place. If the sensitivity level doesn't trigger a recording, you'll never have a chance to grab a notification.
+
 #### WebSockets
 
 The API has a web socket endpoint exposed that carries some real-time data on it in a binary format. A working websocket connection implementation was tried to see what could be grabbed from this stream, but in the end I could not figure out exactly how to get anything meaningful out of it.
